@@ -8,6 +8,8 @@
 
 ```sh
 uv add pillow
+# heic, avif, and qoi support for Pillow
+uv add pillow-heif
 ```
 
 ```sh
